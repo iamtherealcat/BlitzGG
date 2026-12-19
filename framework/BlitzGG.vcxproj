@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{73EE4401-6EC3-48B2-97AB-F2EE6213409D}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>BlitzGG</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\assets.rc" />
+    <None Include="data\fonts\fa-solid-900.ttf" />
+    <None Include="data\fonts\FontAwesome-LICENSE.txt" />
+    <None Include="data\fonts\Inter-685.ttf" />
+    <None Include="data\fonts\Inter-Black.ttf" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\Inter-Regular.ttf" />
+    <ClInclude Include="data\oni.hpp" />
+    <ClInclude Include="data\oni_dx11.hpp" />
+    <ClInclude Include="data\oni_frames.hpp" />
+    <ClCompile Include="gui.cpp" />
+    <ClInclude Include="headers\loader.hpp" />
+    <ClCompile Include="helpers\render.cpp" />
+    <ClInclude Include="helpers\render.hpp" />
+    <ClCompile Include="main.cpp" />
+    <None Include="settings\Project.props" />
+    <ClInclude Include="tests\replay.hpp" />
+    <ClInclude Include="widgets\canvas.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

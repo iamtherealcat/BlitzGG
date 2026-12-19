@@ -1,0 +1,45 @@
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<ItemGroup>
+<Filter Include="application"><UniqueIdentifier>{65620b8d-da0d-5659-84b8-c29aa8857d13}</UniqueIdentifier></Filter>
+<Filter Include="data"><UniqueIdentifier>{0698aac9-9d6c-5226-816e-f6906d1195bc}</UniqueIdentifier></Filter>
+<Filter Include="headers"><UniqueIdentifier>{d4e0163a-40e6-5d30-b7b8-b6b591a6b372}</UniqueIdentifier></Filter>
+<Filter Include="helpers"><UniqueIdentifier>{d0e4ef48-85bc-5abe-841d-61244612ac5f}</UniqueIdentifier></Filter>
+<Filter Include="settings"><UniqueIdentifier>{6e22e40d-f345-5648-bdf4-2ef42519cd38}</UniqueIdentifier></Filter>
+<Filter Include="tests"><UniqueIdentifier>{9e2eaeef-cb7a-54c8-87ef-f7a076ea7382}</UniqueIdentifier></Filter>
+<Filter Include="thirdparty"><UniqueIdentifier>{06b1e2d1-0e86-51b7-b0d5-c8057c608fee}</UniqueIdentifier></Filter>
+<Filter Include="widgets"><UniqueIdentifier>{d390e89c-5a9a-5f7e-853b-d1c775add1df}</UniqueIdentifier></Filter>
+    <ResourceCompile Include="data\assets.rc"><Filter>data</Filter></ResourceCompile>
+    <None Include="data\fonts\fa-solid-900.ttf"><Filter>data</Filter></None>
+    <None Include="data\fonts\FontAwesome-LICENSE.txt"><Filter>data</Filter></None>
+    <None Include="data\fonts\Inter-685.ttf"><Filter>data</Filter></None>
+    <None Include="data\fonts\Inter-Black.ttf"><Filter>data</Filter></None>
+    <None Include="data\fonts\Inter-OFL.txt"><Filter>data</Filter></None>
+    <None Include="data\fonts\Inter-Regular.ttf"><Filter>data</Filter></None>
+    <ClInclude Include="data\oni.hpp"><Filter>data</Filter></ClInclude>
+    <ClInclude Include="data\oni_dx11.hpp"><Filter>data</Filter></ClInclude>
+    <ClInclude Include="data\oni_frames.hpp"><Filter>data</Filter></ClInclude>
+    <ClCompile Include="gui.cpp"><Filter>application</Filter></ClCompile>
+    <ClInclude Include="headers\loader.hpp"><Filter>headers</Filter></ClInclude>
+    <ClCompile Include="helpers\render.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClInclude Include="helpers\render.hpp"><Filter>helpers</Filter></ClInclude>
+    <ClCompile Include="main.cpp"><Filter>application</Filter></ClCompile>
+    <None Include="settings\Project.props"><Filter>settings</Filter></None>
+    <ClInclude Include="tests\replay.hpp"><Filter>tests</Filter></ClInclude>
+    <ClInclude Include="widgets\canvas.hpp"><Filter>widgets</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h"><Filter>thirdparty</Filter></ClInclude>
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp"><Filter>thirdparty</Filter></ClCompile>
+    <ClInclude Include="..\thirdparty\imgui\imgui.h"><Filter>thirdparty</Filter></ClInclude>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp"><Filter>thirdparty</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp"><Filter>thirdparty</Filter></ClCompile>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h"><Filter>thirdparty</Filter></ClInclude>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp"><Filter>thirdparty</Filter></ClCompile>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h"><Filter>thirdparty</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h"><Filter>thirdparty</Filter></ClInclude>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp"><Filter>thirdparty</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp"><Filter>thirdparty</Filter></ClCompile>
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h"><Filter>thirdparty</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h"><Filter>thirdparty</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h"><Filter>thirdparty</Filter></ClInclude>
+    <None Include="..\thirdparty\imgui\LICENSE.txt"><Filter>thirdparty</Filter></None>
+</ItemGroup>
+</Project>
