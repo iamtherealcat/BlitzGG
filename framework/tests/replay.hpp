@@ -20,7 +20,7 @@ inline void replay(Loader& m,int n){
     if(n==1829||n==3750||n==3844)m.option=1;
     if(n==1876||n==3780||n==3880)m.option=0;
     if(n==1960||n==3912)m.switches[0]=true;
-    if(n==419||n==670||n==990||n==3290)strcpy_s(m.values[0],n==670?"guest":"demo");
+    if(n==419||n==670||n==990||n==3290)strcpy_s(m.values[0],n==670?"guest":"player");
     if(n==500||n==3310)strcpy_s(m.values[1],"example");
     if((n>=349&&n<362)||(n>=532&&n<620)||(n>=1050&&n<1073)||(n>=3330&&n<3350))io.AddMousePosEvent(210,351);
     else if((n>=2022&&n<2038)||(n>=2440&&n<2453)||(n>=4004&&n<4031))io.AddMousePosEvent(188,555);

@@ -1,6 +1,8 @@
 # BLITZ.GG · Dear ImGui loader interface
 
-An animated two-screen Windows UI study in C++20 with a DirectX 11 renderer. The reference video calls the project BLITZ.GG and the in-app logo reads BLITZ.CC.
+![BLITZ.GG interface on the Code Engine background](docs/preview.png)
+
+An animated two-screen Windows interface in C++20 with a DirectX 11 renderer. The reference video calls the project BLITZ.GG and the in-app logo reads BLITZ.CC.
 
 ## Try it
 
@@ -9,7 +11,7 @@ An animated two-screen Windows UI study in C++20 with a DirectX 11 renderer. The
 3. Scroll the product list, select a row and try the small pager below the banner. Drag the lower-left strip to reveal the second switch.
 4. Select **Continue** to see a four-second simulated load. Escape dismisses the overlay or returns to the first screen.
 
-All product labels, switches and status indicators are local UI demonstrations. There is no authentication service, account storage, network connection or interaction with games.
+The switches and status indicators update the interface locally. There is no authentication service, account storage, network connection or interaction with games.
 
 ## Build
 

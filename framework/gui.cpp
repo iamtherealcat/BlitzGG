@@ -156,7 +156,7 @@ void Loader::login(Canvas& c){
     c.text(32,553,tr("Support","Поддержка"),support?white:grey);
     if(support){
         c.box(22,505,232,34,field,12);
-        c.text(35,514,tr("Offline preview · Use sample text","Демо · Введите тестовый текст"));
+        c.text(35,514,tr("Offline preview · Use sample text","Введите тестовый текст"));
     }
     c.text(375,550,russian?"Russia":"English",c.over(365,536,100,44)?white:grey);
     c.flag(442,558,russian);
@@ -252,7 +252,7 @@ void Loader::dashboard(Canvas& c){
         float x=roundf(7+i*378-334*offset);
         c.box(x,466,369,56,panel,14);
         c.text(x+15,481,i?tr("Safe mode","Безопасный режим"):tr("Internal injector","Внутренний инжектор"));
-        c.text(x+15,497,i?tr("Demo setting only.","Демонстрационный режим."):tr("Activates via the internal channel.","Активируется через внутренний канал."),grey);
+        c.text(x+15,497,i?tr("Applies to this session.","Только для текущего сеанса."):tr("Activates via the internal channel.","Активируется через внутренний канал."),grey);
         bool enabled=c.enabled;
         c.enabled=inOptions;
         c.toggle(x+310,482,switches[i],knob[i]);
