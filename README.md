@@ -1,8 +1,8 @@
-# BLITZ.GG · Dear ImGui loader interface
+# BLITZ.CC Loader · Dear ImGui
 
-![BLITZ.GG interface on the Code Engine background](docs/preview.png)
+![BLITZ.CC interface on the Code Engine background](docs/preview.png)
 
-An animated two-screen Windows interface in C++20 with a DirectX 11 renderer. The reference video calls the project BLITZ.GG and the in-app logo reads BLITZ.CC.
+An animated two-screen Windows interface in C++20 with a DirectX 11 renderer. The project uses the BLITZ.CC name shown in the interface. Existing links and build filenames retain the original BlitzGG identifier.
 
 ## Try it
 
@@ -27,6 +27,6 @@ Run `.\build.ps1 -Test` in PowerShell 7 to build and run the offline timeline an
 
 ## Reference and credits
 
-Based on [Past Owl's BLITZ.GG showcase](https://www.youtube.com/watch?v=B6SdosHnjc0). This unofficial study includes an animated guest avatar and original geometric placeholders for the game illustrations. No video frames are embedded. The artwork, trademarks and design in the reference remain with their respective owners.
+Based on [Past Owl's loader showcase](https://www.youtube.com/watch?v=B6SdosHnjc0). This unofficial study includes an animated guest avatar and original geometric placeholders for the game illustrations. No video frames are embedded. The artwork, trademarks and design in the reference remain with their respective owners.
 
 See the licenses for [Dear ImGui](thirdparty/imgui/LICENSE.txt), [Inter](framework/data/fonts/Inter-OFL.txt) and [Font Awesome](framework/data/fonts/FontAwesome-LICENSE.txt).

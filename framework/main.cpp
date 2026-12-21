@@ -57,7 +57,7 @@ int Run(HINSTANCE instance,std::wstring_view mode){
     wc.cbSize=sizeof(wc);wc.lpfnWndProc=WindowProc;wc.hInstance=instance;
     wc.hCursor=LoadCursorW(nullptr,IDC_ARROW);wc.lpszClassName=L"BlitzGGPreview";
     if(!RegisterClassExW(&wc))return 1;
-    HWND hwnd=CreateWindowExW(test?0:WS_EX_NOREDIRECTIONBITMAP,wc.lpszClassName,L"BlitzGG",WS_POPUP|WS_MINIMIZEBOX|WS_SYSMENU,
+    HWND hwnd=CreateWindowExW(test?0:WS_EX_NOREDIRECTIONBITMAP,wc.lpszClassName,L"BLITZ.CC Loader",WS_POPUP|WS_MINIMIZEBOX|WS_SYSMENU,
         (GetSystemMetrics(SM_CXSCREEN)-W)/2,(GetSystemMetrics(SM_CYSCREEN)-H)/2,W,H,nullptr,nullptr,instance,nullptr);
     if(!hwnd)return 1;
     dx11::Render render;
